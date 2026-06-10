@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>U-STREAMING</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/estilo.css') }}">
+</head>
+
+<body>
+
+<header>
+    <div class="logo-principal">
+        <img src="{{ url_for('static', filename='img/logo.png') }}" alt="U-STREAMING">
+        <span>U-STREAMING</span>
+
+    </div>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#plataformas">Plataformas</a>
+        <a href="#pagos">Pagos</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+</header>
+
+<section class="contenedor" id="inicio">
+
+    <div class="logo-inicio">
+        <img src="{{ url_for('static', filename='img/logo.jpg') }}" alt="U-STREAMING">
+    </div>
+
+    <h1>🎬 U-STREAMING</h1>
+
+    <p class="subtitulo">
+        Las mejores plataformas premium al mejor precio 🚀
+    </p>
+
+    <div class="aviso">
+        ⚡ Entrega rápida | 🛡️ Garantía | 💬 Soporte 24/7
+    </div>
+
+</section>
+
+
+
+<div class="filtros">
+
+    <button class="filtro-btn active" onclick="filtrar('todos')">
+        Todos
+    </button>
+
+    <button class="filtro-btn" onclick="filtrar('Streaming')">
+        Streaming
+    </button>
+
+    <button class="filtro-btn" onclick="filtrar('Musica')">
+        Música
+    </button>
+
+    <button class="filtro-btn" onclick="filtrar('IA')">
+        IA
+    </button>
+
+    <button class="filtro-btn" onclick="filtrar('TV en Vivo')">
+        Tv en Vivo
+    </button>
+    
+    <button class="filtro-btn" onclick="filtrar('Licencias')">
+        Licencias
+    </button>
+
+</div>
+
+<div class="categorias" id="plataformas">
+
+
+
+{% for p in plataformas %}
+{% if p.activo %}
+
+<div class="tarjeta" data-categoria="{{ p.categoria }}">
+
+    <img src="{{ url_for('static', filename='img/' + p.id + '.jpg') }}">
+
+    <div class="estado">🟢 Disponible</div>
+
+    <h3>{{ p.nombre }}</h3>
+
+    <div class="categoria-tag">
+📂 {{ p.categoria }}
+</div>
+
+    <p class="plan">{{ p.descripcion }}</p>
+
+    <div class="precio">{{ p.precio }}</div>
+
+    <button class="detalles-btn" onclick="abrirModal('{{ p.id }}')">
+        📋 Ver detalles
+    </button>
+
+
+
+    <a class="comprar"
+       href="https://wa.me/51969754673?text=Hola quiero {{ p.nombre }}">
+        Comprar
+    </a>
+
+</div>
+
+<!-- MODAL -->
+    <div id="{{ p.id }}" class="modal">
+        <div class="modal-contenido" onclick="event.stopPropagation()">
+
+            <span class="cerrar" onclick="cerrarModal('{{ p.id }}')">✖</span>
+
+            <h2>{{ p.nombre }}</h2>
+
+            <p class="detalle-producto">
+               {{ p.get('detalles', p.descripcion) }}
+            </p>
+
+            <h3>{{ p.precio }}</h3>
+
+        </div>
+    </div>
+
+{% endif %}
+{% endfor %}
+
+</div>
+<!-- PAGOS -->
+<div class="pagos" id="pagos">
+    <h2>💳 Métodos de Pago</h2>
+
+    <div class="metodos">
+        <div class="metodo">🟪 Yape</div>
+        <div class="metodo">🟦 Plin</div>
+        <div class="metodo">🏦 Transferencia Bancaria</div>
+    </div>
+</div>
+
+<!-- FAQ -->
+<div class="faq" id="faq">
+    <h2>❓ Preguntas Frecuentes</h2>
+
+    <details>
+        <summary>¿La cuenta es compartida?</summary>
+        <p>Sí, según el plan adquirido pero siempre es con perfil privado.</p>
+    </details>
+
+    <details>
+        <summary>¿Cuánto dura la garantía?</summary>
+        <p>Depende de la plataforma.</p>
+    </details>
+
+    <details>
+        <summary>¿Cómo recibo mi cuenta?</summary>
+        <p>Por WhatsApp.</p>
+    </details>
+</div>
+
+<script>
+function abrirModal(id){
+    document.getElementById(id).classList.add("show");
+    document.body.style.overflow = "hidden";
+}
+
+function cerrarModal(id){
+    document.getElementById(id).classList.remove("show");
+    document.body.style.overflow = "auto";
+}
+
+window.addEventListener("click", function(e){
+    document.querySelectorAll(".modal").forEach(m=>{
+        if(e.target === m){
+            cerrarModal(m.id);
+        }
+    });
+});
+</script>
+
+<footer>
+    <p>© 2026 U-STREAMING - Todos los derechos reservados</p>
+</footer>
+
+<script>
+function filtrar(categoria){
+
+    const tarjetas = document.querySelectorAll(".tarjeta");
+
+    tarjetas.forEach(tarjeta => {
+
+        if(
+            categoria === "todos" ||
+            tarjeta.dataset.categoria === categoria
+        ){
+            tarjeta.style.display = "block";
+        }
+        else{
+            tarjeta.style.display = "none";
+        }
+
+    });
+
+    document.querySelectorAll(".filtro-btn")
+    .forEach(btn => btn.classList.remove("active"));
+
+    event.target.classList.add("active");
+}
+</script>
+
+<a href="https://wa.me/51969754673"
+   class="whatsapp-float"
+   target="_blank">
+    💬
+</a>
+
+<div id="particles-js"></div>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: {
+      value: 60
+    },
+    color: {
+      value: "#00ffff"
+    },
+    shape: {
+      type: "circle"
+    },
+    opacity: {
+      value: 0.3
+    },
+    size: {
+      value: 3
+    },
+    line_linked: {
+      enable: true,
+      distance: 150,
+      color: "#00ffff",
+      opacity: 0.2,
+      width: 1
+    },
+    move: {
+      enable: true,
+      speed: 1
+    }
+  }
+});
+</script>
+
+</body>
+</html>

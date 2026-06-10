@@ -1,0 +1,203 @@
+[
+    {
+        "id": "netflix",
+        "nombre": "Netflix Premium",
+        "descripcion": "Perfil Premium + garantía",
+        "precio": "S/15",
+        "activo": true,
+        "categoria": "Streaming",
+        "detalles": "✅ Perfil Premium\r\n✅ Garantía incluida\r\n✅ Compatible con TV, PC y móvil\r\n⚡ Entrega rápida\r\n ⚠️ SOLO 1 DISPOSITIVO ⚠️ "
+    },
+    {
+        "id": "disney",
+        "nombre": "Disney+ Premium",
+        "descripcion": "7 ESPN + Marvel + Pixar + Star Wars",
+        "precio": "S/9",
+        "active": true,
+        "activo": true,
+        "categoria": "Streaming",
+        "detalles": "✅ Perfil Premium\r\n✅ Incluye 7 ESPN \r\n✅ Garantía incluida\r\n✅ Compatible con TV, PC y móvil\r\n⚡ Entrega rápida\r\n ⚠️ SOLO 1 DISPOSITIVO ⚠️"
+    },
+    {
+        "id": "hbo",
+        "nombre": "HBO Max",
+        "descripcion": "Series exclusivas",
+        "precio": "S/8",
+        "active": true,
+        "activo": true,
+        "categoria": "Streaming",
+        "detalles": "✅ Perfil Premium\r\n✅ Plan Platino\r\n✅ Garantía incluida\r\n✅ Compatible con TV, PC y móvil\r\n⚡ Entrega rápida\r\n ⚠️ SOLO 1 DISPOSITIVO ⚠️"
+    },
+    {
+        "id": "prime",
+        "nombre": "Prime Video",
+        "descripcion": "Películas y series incluidas",
+        "precio": "S/8",
+        "activo": true,
+        "categoria": "Streaming",
+        "detalles": "✅ Perfil Premium\r\n✅ Garantía incluida\r\n✅ Compatible con TV, PC y móvil\r\n⚡ Entrega rápida\r\n ⚠️ SOLO 1 DISPOSITIVO ⚠️"
+    },
+    {
+        "id": "spotify",
+        "nombre": "Spotify Premium",
+        "descripcion": "Música sin anuncios",
+        "precio": "S/13",
+        "acctivo": true,
+        "activo": true,
+        "categoria": "Musica",
+        "detalles": "✅ Perfil Premium\r\n✅ Garantía incluida\r\n✅ Compatible con TV, PC y móvil\r\n✅ Activacion a tu Correo Propio\r\n⚡ Entrega rápida\r\n"
+    },
+    {
+        "id": "paramount",
+        "nombre": "Paramount+",
+        "descripcion": "Series y películas exclusivas",
+        "precio": "S/8",
+        "activo": true,
+        "categoria": "Streaming",
+        "detalles": "✅ Perfil Premium\r\n✅ Garantía incluida\r\n✅ Compatible con TV, PC y móvil\r\n⚡ Entrega rápida\r\n ⚠️ SOLO 1 DISPOSITIVO ⚠️"
+    },
+    {
+        "id": "youtube",
+        "nombre": "Youtube / PERFIL",
+        "descripcion": "Youtube Premium + Music",
+        "precio": "S/7.50",
+        "activo": true,
+        "categoria": "Musica",
+        "detalles": "✅ Perfil Premium\r\n✅ Garantía incluida\r\n✅ Compatible con TV, PC y móvil\r\n✅ Activacion a tu Correo Propio\r\n✅ Renovable hasta 3-4 Meses\r\n⚡ Entrega rápida\r\n"
+    },
+    {
+        "id": "Google One",
+        "nombre": "Google One / 1 MES",
+        "descripcion": "Google One + Gemini Pro IA",
+        "detalles": "✅ 5 TB de almacenamiento en la nube\r\n✅ Gemini Pro IA\r\n✅ Activacion a CORREO PROPIO\r\n🔒 Cuenta segura y confiable\r\n⚡ Activación rápida\r\n🛠️ Soporte disponible\r\n",
+        "precio": "S/14",
+        "categoria": "IA",
+        "activo": true
+    },
+    {
+        "id": "Dgo ",
+        "nombre": "Directv go",
+        "descripcion": "Canales en vivo + Deportes + Peliculas",
+        "detalles": "📺 Canales en vivo: 109 canales\r\n\r\n⚽ Deportes y fútbol en directo\r\n\r\n🎬 Películas y series\r\n\r\n📱 Compatible con TV, PC y móvil\r\n\r\n⚡ Activación rápida\r\n\r\n🛠️ Soporte disponible\r\n\r\n⚠️ SOLO 1 DISPOSITIVO ⚠️\r\n",
+        "precio": "S/25",
+        "categoria": "Streaming",
+        "activo": true
+    },
+    {
+        "id": "Oleada",
+        "nombre": "Oleada TV",
+        "descripcion": "Miles de canales, películas y series",
+        "detalles": "🚨 EXCLUSIVO PARA DISPOSITIVOS ANDROID\r\n✅ TV Android | TV Box | Celulares Android\r\n\r\n📺 OLEADA es una potente aplicación que te brinda acceso a miles de contenidos en un solo lugar:\r\n🎬 Canales en vivo, series y películas\r\n🍿 Estrenos recientes de cine y televisión\r\n👨‍👩‍👧‍👦 Animación y contenido para toda la familia\r\n📡 Programas populares y documentales\r\n⭐ Biografías de tus actores y actrices favoritos",
+        "precio": "S/9",
+        "categoria": "TV en Vivo",
+        "activo": true
+    },
+    {
+        "id": "Viki ",
+        "nombre": "Viki Rakuten",
+        "descripcion": "Series y Peliculas Asiaticas",
+        "detalles": "🌟 Rakuten Viki: El paraíso de los Doramas 🌟 \r\nDisfruta de las mejores series y películas de Corea, China, Japón y Tailandia. \r\n✅ Estrenos exclusivos.\r\n✅ Calidad HD y sin anuncios. \r\n✅ Subtítulos 100% en español.\r\n✅ Garantia y Soporte incluido\r\n¡Pide tu cuenta Premium y empieza el maratón hoy! 🍿✨\r\n",
+        "precio": "S/9",
+        "categoria": "Streaming",
+        "activo": true
+    },
+    {
+        "id": "Google One 1 año",
+        "nombre": "Google One / 12 MESES",
+        "descripcion": "Google One + Gemini Pro IA",
+        "detalles": "✅ 5 TB de almacenamiento en la nube\r\n✅ Gemini Pro IA\r\n✅ Activacion a CORREO PROPIO\r\n🔒 Cuenta segura y confiable\r\n⚡ Activación rápida\r\n🛠️ Soporte disponible\r\n",
+        "precio": "S/35",
+        "categoria": "IA",
+        "activo": true
+    },
+    {
+        "id": "youtube familiar",
+        "nombre": "Youtube / FAMILIAR",
+        "descripcion": "Youtube Premium + Music (PLAN FAMILIAR)",
+        "detalles": "✅ Activacion a tu Correo Propio \r\n✅ Podras invitar a 6 miembros al PLAN FAMILIAR (6 INCLUYENDOTE)\r\n✅ Garantía incluida\r\n✅ Duracion de 1 Mes\r\n✅ No Renovable\r\n⚡ Entrega rápida",
+        "precio": "S/15",
+        "categoria": "Musica",
+        "activo": true
+    },
+    {
+        "id": "movistar",
+        "nombre": "Movistar + L1MAX",
+        "descripcion": "Movistar TV con L1 MAX incluido (PERFIL)",
+        "detalles": "✅ Perfil Premium\r\n✅ Incluye L1MAX + CANALES + PELICULAS + SERIES\r\n✅ Solo activacion a TV\r\n✅ Renovable \r\n✅ Garantia \r\n⚡ Entrega rápida",
+        "precio": "S/25",
+        "categoria": "Streaming",
+        "activo": true
+    },
+    {
+        "id": "Apple tv",
+        "nombre": "Apple Tv",
+        "descripcion": "Apple TV + MLS",
+        "detalles": "✅ Perfil Premium\r\n✅ Incluye MLS + Peliculas + Series + Deportes\r\n✅ Compatible con TV, PC y móvil\r\n✅ Renovable\r\n✅ Garantia \r\n⚡ Entrega rápida",
+        "precio": "S/6",
+        "categoria": "Streaming",
+        "activo": true
+    },
+    {
+        "id": "Crunchyroll",
+        "nombre": "Crunchyroll (PERFIL)",
+        "descripcion": "Crunchyroll Premium (PERFIL)",
+        "detalles": "✅ Perfil Premium\r\n✅ PLAN Mega fan \r\n✅ Compatible con TV, PC y móvil\r\n✅ Garantia y Soporte\r\n⚡ Entrega rápida",
+        "precio": "S/6",
+        "categoria": "Streaming",
+        "activo": true
+    },
+    {
+        "id": "Crunchyroll FAM",
+        "nombre": "Crunchyroll (CUENTA COMPLETA)",
+        "descripcion": "Crunchyroll Premium (COMPLETA)",
+        "detalles": "✅ Cuenta Completa Premium \r\n✅ 5 Perfiles ( 4 en sinmultaneo)\r\n✅ Renovable\r\n✅ Compatible con TV, PC y móvil\r\n✅ Garantia y Soporte\r\n⚡ Entrega rápida\r\n",
+        "precio": "S/15",
+        "categoria": "Streaming",
+        "activo": true
+    },
+    {
+        "id": "vix",
+        "nombre": "Vix+ (PERFIL)",
+        "descripcion": "Vix premium (PERFIL)",
+        "detalles": "✅ Perfil Premium\r\n✅ Incluye Canales en vivo, Series, Peliculas mexicanas \r\n✅ Compatible con TV, PC y móvil\r\n✅ Garantia y Soporte\r\n⚡ Entrega rápida\r\n",
+        "precio": "S/5",
+        "categoria": "Streaming",
+        "activo": true
+    },
+    {
+        "id": "vix cuenta",
+        "nombre": "Vix+ (CUENTA COMPLETA)",
+        "descripcion": "Vix premium (COMPLETA)",
+        "detalles": "✅ Cuenta Completa\r\n✅ Incluye Canales en vivo, Series, Peliculas Mexicana\r\n✅ 5 Perfiles ( 4 en Sinmultaneo)\r\n✅ Compatible con TV, PC y móvil\r\n✅ Garantia y Soporte\r\n⚡ Entrega rápida",
+        "precio": "S/15",
+        "categoria": "Streaming",
+        "activo": true
+    },
+    {
+        "id": "office ",
+        "nombre": "Microsoft 360 ",
+        "descripcion": "OFFICE 360 x12 MESES",
+        "detalles": "✅ Microsoft 360 x12 Meses\r\n✅ 5 dispositivos \r\n✅ Se le brinda correo y contraseña \r\n✅ Soporte de Activacion \r\n⚡ Entrega rápida\r\n",
+        "precio": "S/20",
+        "categoria": "Licencias",
+        "activo": true
+    },
+    {
+        "id": "windows11",
+        "nombre": "Windows 11 PRO",
+        "descripcion": "lincencia de Windows 11 PRO",
+        "detalles": "🔑 Características clave:\r\n✅ Activacion a solo 1 PC\r\n✅ Vinculación a tu cuenta de Microsoft\r\n✅ Actualización de Windows Home 11 a Windows Pro 10/11\r\n✅ Geografía de la clave: todo el mundo\r\n✅ Soporte de Microsoft\r\n✅ Compatible con todos los sistemas de bits: x32/x64\r\n✅ Compatible con todos los idiomas",
+        "precio": "S/25",
+        "categoria": "Licencias",
+        "activo": true
+    },
+    {
+        "id": "Autodesk",
+        "nombre": "Autodesk Suite",
+        "descripcion": "Autodesk Suite x 12 meses ( ORIGINAL)",
+        "detalles": "Acceso Full a +40 Programas:\r\nNo solo es AutoCAD. Incluye Revit, Civil 3D, Inventor, 3ds Max, Maya y más. ¡Todo en un solo lugar!\r\n\r\n✅ Activacion a tu Propio Correo\r\n✅ Producto Original \r\n✅ Garantia y Soporte \r\n",
+        "precio": "S/25",
+        "categoria": "Licencias",
+        "activo": true
+    }
+]
